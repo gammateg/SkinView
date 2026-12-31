@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.local/
+qa/
+*.log
+.env
+.env.*
+*.db
+*.db-*
+*.sqlite*
+*.csv
+*.zip
+*.pem
+*.key
